@@ -1,5 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "indexVersion": "2.0.0",
+  "formatVersion": "2.0.0",
   "songs": [
     {
       "name": "September",
