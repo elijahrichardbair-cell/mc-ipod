@@ -1,12 +1,13 @@
 {
   "version": "2.0.0",
-  "indexVersion": "2.0.0",
-  "formatVersion": "2.0.0",
   "songs": [
     {
+      "type": "song",
       "name": "September",
-      "artist": "Earth, Wind & Fire",
-      "url": "https://raw.githubusercontent.com/elijahrichardbair-cell/mc-ipod/main/Earth%2C%20Wind%20%26%20Fire%20-%20September%20(Official%20HD%20Video).dfpwm"
+      "author": "Earth, Wind & Fire",
+      "speed": 1,
+      "file": "https://raw.githubusercontent.com/elijahrichardbair-cell/mc-ipod/main/Earth%2C%20Wind%20%26%20Fire%20-%20September%20(Official%20HD%20Video).dfpwm",
+      "time": 215
     }
   ]
 }
